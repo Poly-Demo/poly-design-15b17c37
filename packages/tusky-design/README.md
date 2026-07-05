@@ -6,6 +6,7 @@ React component library used by the PolyShopping demo. Published to npm and pack
 
 - `Button`
 - `Badge`
+- `Card`
 - `IconButton`
 - `Price`
 - `Rating`
